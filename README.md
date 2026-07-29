@@ -22,7 +22,6 @@
 
 ## 🚀 كيفية التشغيل (Usage)
 
-1. **استคลون المستودع (Clone Repository):**
-   ```bash
+1. **استنسخ المستودع (Clone Repository):**   ```bash
    git clone [https://github.com/khalidalhoudaly/facial-expression-recognition-pytorch.git](https://github.com/khalidalhoudaly/facial-expression-recognition-pytorch.git)
    cd facial-expression-recognition-pytorch
